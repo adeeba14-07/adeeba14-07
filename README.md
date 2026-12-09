@@ -296,11 +296,7 @@ An exploration of AI tool-calling workflows and the integration of Python-based 
 ## 📊 GitHub Statistics & Languages
 
 <p align="center">
-  <img
-    src="./github-metrics.svg"
-    width="100%"
-    alt="GitHub Statistics and Languages"
-  />
+  <img src="./github-metrics.svg" width="100%" alt="GitHub Statistics and Languages" />
 </p>
 
 
@@ -324,11 +320,7 @@ An exploration of AI tool-calling workflows and the integration of Python-based 
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/adeeba14-07/adeeba14-07/output/activity-graph.svg"
-    width="100%"
-    alt="GitHub Contribution Activity"
-  />
+  <img src="https://raw.githubusercontent.com/adeeba14-07/adeeba14-07/output/activity-graph.svg" width="100%" alt="GitHub Contribution Activity" />
 </p>
 
 
@@ -339,9 +331,9 @@ An exploration of AI tool-calling workflows and the integration of Python-based 
 
 ## 🐍 Contribution Snake
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/adeeba14-07/adeeba14-07/output/github-contribution-grid-snake.svg)
-
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/adeeba14-07/adeeba14-07/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake" />
+</p>
 
 <!-- CONNECT -->
 
