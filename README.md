@@ -13,7 +13,7 @@
   alt="Adeeba Tasneem profile banner"/>
 </p>
 
-<h1 align="center">Hi, I'm Adeeba Tasneem 👋</h1>
+<h1 align="center">Hi, I'm Adeeba Tasneem </h1>
 
 <h3 align="center">
   B.Tech CSE Student | AI/ML Enthusiast | Developer
@@ -43,13 +43,13 @@ I'm a **Computer Science Engineering student at Shadan Women's College of Engine
 
 I enjoy working on projects that combine programming, machine learning, natural language processing, and Generative AI.
 
-- 🎓 B.Tech Computer Science Engineering
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 🧠 Interested in Generative AI, LLMs and RAG systems
-- 🔎 Exploring NLP, information retrieval and document intelligence
-- 💻 Building full-stack and AI-powered applications
-- 🚀 Learning through hands-on projects and experimentation
-- 🤝 Interested in collaboration and continuous learning
+-  B.Tech Computer Science Engineering
+-  Exploring Artificial Intelligence and Machine Learning
+-  Interested in Generative AI, LLMs and RAG systems
+-  Exploring NLP, information retrieval and document intelligence
+-  Building full-stack and AI-powered applications
+-  Learning through hands-on projects and experimentation
+-  Interested in collaboration and continuous learning
 
 **Currently exploring:** AI Agents, LLM applications, RAG pipelines and intelligent automation.
 
@@ -110,7 +110,7 @@ A selection of projects I've built and explored across AI, machine learning, NLP
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ PhishGuard AI
+###  PhishGuard AI
 
 **Machine Learning-Based Phishing Detection**
 
@@ -137,7 +137,7 @@ A web application that identifies potentially malicious URLs using a trained Ran
 </td>
 <td width="50%" valign="top">
 
-### 📚 Provenance RAG
+###  Provenance RAG
 
 **Source-Cited RAG System for Trustworthy Document Analysis**
 
@@ -164,7 +164,7 @@ A document intelligence system designed to generate grounded answers with verifi
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 ConceptCartographer
+###  ConceptCartographer
 
 **NLP-Based Interactive Concept Mapping**
 
@@ -190,7 +190,7 @@ An NLP application that extracts concepts and relationships from textbook chapte
 </td>
 <td width="50%" valign="top">
 
-### ✨ Citexa
+###  Citexa
 
 **Source-Grounded Adaptive Study Companion**
 
@@ -219,7 +219,7 @@ An AI-powered learning application designed to help students understand and veri
 <tr>
 <td width="50%" valign="top">
 
-### 🤝 TalenTrade
+###  TalenTrade
 
 **Full-Stack Skill Exchange Platform**
 
@@ -244,7 +244,7 @@ A platform that connects people who want to exchange skills and learn from each 
 </td>
 <td width="50%" valign="top">
 
-### 💡 Engram
+###  Engram
 
 **AI-Powered Laptop Support Agent with Memory**
 
@@ -270,7 +270,7 @@ A support agent that remembers device information, previously reported symptoms,
 <tr>
 <td colspan="2" valign="top">
 
-### ⚙️ AI Tool Calling
+###  AI Tool Calling
 
 **Python-Based AI Tool Calling Project**
 
