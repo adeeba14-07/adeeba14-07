@@ -296,10 +296,8 @@ An exploration of AI tool-calling workflows and the integration of Python-based 
 ## 📊 GitHub Statistics & Languages
 
 <p align="center">
-  <img src="./github-metrics.svg" width="100%" alt="GitHub Statistics and Languages" />
+  <img src="./github-metrics.svg" width="800" alt="GitHub Statistics and Languages" />
 </p>
-
-
 ---
 
 <!-- CONTRIBUTION STREAK -->
