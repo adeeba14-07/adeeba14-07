@@ -292,20 +292,17 @@ An exploration of AI tool-calling workflows and the integration of Python-based 
 
 <!-- GITHUB STATISTICS -->
 
-## 📊 GitHub Statistics
+
+## 📊 GitHub Statistics & Languages
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=adeeba14-07&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-    height="165"
-    alt="GitHub Statistics"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=adeeba14-07&layout=compact&theme=tokyonight&hide_border=true"
-    height="165"
-    alt="Top Languages"
+    src="./github-metrics.svg"
+    width="100%"
+    alt="GitHub Statistics and Languages"
   />
 </p>
+
 
 ---
 
@@ -323,15 +320,17 @@ An exploration of AI tool-calling workflows and the integration of Python-based 
 
 <!-- CONTRIBUTION ACTIVITY -->
 
+
 ## 📈 Contribution Activity
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=adeeba14-07&theme=tokyo-night&hide_border=true&area=true"
+    src="https://raw.githubusercontent.com/adeeba14-07/adeeba14-07/output/activity-graph.svg"
     width="100%"
     alt="GitHub Contribution Activity"
   />
 </p>
+
 
 ---
 
@@ -341,7 +340,6 @@ An exploration of AI tool-calling workflows and the integration of Python-based 
 ## 🐍 Contribution Snake
 
 ![GitHub Contribution Snake](https://raw.githubusercontent.com/adeeba14-07/adeeba14-07/output/github-contribution-grid-snake.svg)
-
 
 ---
 
