@@ -156,6 +156,9 @@ A document intelligence system designed to generate grounded answers with verifi
 <a href="https://github.com/adeeba14-07/provenance-rag">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+<a href="https://provenance-rag.streamlit.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-0D1117?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</a>
 </p>
 
 </td>
@@ -233,7 +236,7 @@ A platform that connects people who want to exchange skills and learn from each 
 **Tech:** Python, Flask, SQLite, Flask-SocketIO
 
 <p>
-<a href="https://github.com/adeeba14-07/TalenTrade">
+<a href="https://github.com/areeb07-star/TalenTrade--Skill-Exchange-Platform">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://talentrade--skill-exchange-platform.onrender.com">
